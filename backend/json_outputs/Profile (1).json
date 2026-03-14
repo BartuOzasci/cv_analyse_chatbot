@@ -1,0 +1,11 @@
+{
+    "dosya_adi": "Profile (1).pdf",
+    "isim_soyad": "Berkay Tonga",
+    "meslek": "Web Developer, Bilgisayar Mühendisliği",
+    "deneyim_yili": 6,
+    "yetenekler": [
+        "Object-Oriented Programming",
+        "Assembly Language"
+    ],
+    "kisa_ozet": "Modern web teknolojilerinde experiencia sahip olan bir geliştirici, bilimsel yöntemler ve açık kaynaklı projelere interestli."
+}

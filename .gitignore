@@ -1,0 +1,27 @@
+# .gitignore
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+.env
+
+# Node
+frontend/node_modules/
+frontend/.env
+
+# Data/Artifacts
+db/
+*.log
+.DS_Store
+*.swp
+
+# Test/Temp
+*.tmp
+*.bak
+
+# System
+Thumbs.db

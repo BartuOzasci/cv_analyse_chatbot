@@ -1,0 +1,12 @@
+{
+    "dosya_adi": "Profile (4).pdf",
+    "isim_soyad": "Mehmet Ali Selvet",
+    "meslek": "Yazılım Geliştirici",
+    "deneyim_yili": 0,
+    "yetenekler": [
+        "C#",
+        ".NET",
+        "PostgreSQL"
+    ],
+    "kisa_ozet": "Modern web teknolojilerinde ve genel kariyerde yenilikçi fikirleri tartışmak, geliştirici olarak sınırlarımı sürekli zorlamak ve problem çözme yolunda büyümek."
+}

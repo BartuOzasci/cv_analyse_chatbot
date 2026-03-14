@@ -1,0 +1,14 @@
+{
+    "dosya_adi": "Profile.pdf",
+    "isim_soyad": "Yemliha Korkmaz",
+    "meslek": "PHP & JavaScript Developer | WordPress, Nginx & Web Security",
+    "deneyim_yili": 16,
+    "yetenekler": [
+        "HTML5",
+        "Arka Plan Web Geliştirmesi",
+        "OOP (Nesne Yönelimli Programlama)",
+        "Languages",
+        "İngilizce (Professional Working)"
+    ],
+    "kisa_ozet": "Modern web teknolojilerinde veya genel kariyerinde 1-2 cümlelik kısa profesyonel bir özet."
+}
